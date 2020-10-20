@@ -37,6 +37,12 @@ Shop owners have a few expectations:
 
 The fees collected from the shops will be used to fund community projects and the prize pools for mini-games!
 
+## Wandering trader changes
+
+The wandering trader will offer different trades. It will offer random player heads (of people on the whitelist), so be sure to keep an eye out for them!
+
+Each trader will offer different heads
+
 ## FAQ
 
 > How will grief be prevented?
