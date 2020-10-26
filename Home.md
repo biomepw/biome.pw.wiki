@@ -4,7 +4,7 @@ Here you will find information on how season 3 will work!
 
 ## Player bases
 
-Bases are to be built within 5k blocks of spawn/shopping district. This is done to group the community together, and encourage player interaction!
+Bases are **STRONGLY ENCOURAGED** to be built within 5k blocks of spawn/shopping district. This is done to group the community together, and encourage player interaction!
 
 Farms are to be built at 7k+ blocks from spawn/shopping district.
 
@@ -42,6 +42,15 @@ The fees collected from the shops will be used to fund community projects and th
 The wandering trader will offer different trades. It will offer random player heads (of people on the whitelist), so be sure to keep an eye out for them!
 
 Each trader will offer different heads
+
+## Minor changes to the game we've made
+
+- Wandering trader will offer heads as per above
+- Shulkers drop double shells
+- Dragon egg will respawn on death
+- Multiplayer sleep + alterations to it to allow players to disable the skipping of the night (/preventsleep)
+- Check if the chunk you're in is a slime chunk (/slimechunk)
+- Check a villagers workstation (/workstationhighlight)
 
 ## FAQ
 
