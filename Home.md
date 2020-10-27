@@ -6,7 +6,9 @@ Here you will find information on how season 3 will work!
 
 Bases are **STRONGLY ENCOURAGED** to be built within 5k blocks of spawn/shopping district. This is done to group the community together, and encourage player interaction!
 
-Farms are to be built at 7k+ blocks from spawn/shopping district.
+In regards to where you can build, it's entirely first in best dressed. With that being said, be nice to your neighbours!
+
+Farms are to be built at 7k+ blocks from spawn/shopping district. Small farms are accepted, if you're unsure please ask! This is compulsory for all users.
 
 ## Corporations
 
@@ -26,6 +28,8 @@ Incentives for big corps that continue to include new players and collaborate to
 ## Shopping district
 
 The shopping district is aimed to encompass all player shops in a central, managed area. Players can find or create shops of _ANY_ type.
+
+The chosen location for the shopping district is the mooshroom island that we spawn on!
 
 Setting up a shop will an initial payment of 1 diamond block per 10 x 10 plot, 
 In addition to the setup fee, a maintenance fee of 1 diamond _PER WEEK_ fee to be paid every Sunday into a designated location (to be disclosed)
@@ -48,9 +52,12 @@ Each trader will offer different heads
 - Wandering trader will offer heads as per above
 - Shulkers drop double shells
 - Dragon egg will respawn on death
-- Multiplayer sleep + alterations to it to allow players to disable the skipping of the night (/preventsleep)
+- Multiplayer sleep to allow players to disable the skipping of the night (/preventsleep)
 - Check if the chunk you're in is a slime chunk (/slimechunk)
 - Check a villagers workstation (/workstationhighlight)
+- Fire tick is off
+- Enderman grief is off
+- Each player has their own mob spawns (vanilla settings, so 70 monsters per player)
 
 ## FAQ
 
@@ -87,6 +94,18 @@ The whitelist will be auto-cleaning and will cleanse itself of players who haven
 Re-apply and state that you were previously on the whitelist!
 
 
-> I found a bug! What can I do?
+> Are dupes banned?
+
+The rules on dupes are the same as last season.
+- TNT dupe IS allowed
+- The remainder of dupes are banned (gravity, donkey, rails/carpet, etc)
+
+
+> What's the view distance?
+
+10
+
+
+> Need more help/have other questions?
 
 DM husK on Discord, or use the #player-report channel!
