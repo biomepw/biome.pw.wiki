@@ -50,7 +50,7 @@ Each trader will offer different heads
 ## Minor changes to the game we've made
 
 - Wandering trader will offer heads as per above
-- Shulkers drop double shells
+- Shulkers hit by shulker bullets have the chance spawn another shulker (taken from 1.17)
 - Dragon egg will respawn on death
 - Multiplayer sleep to allow players to disable the skipping of the night (/preventsleep)
 - Check if the chunk you're in is a slime chunk (/slimechunk)
