@@ -6,9 +6,9 @@ Here you will find information on how season 3 will work!
 
 Bases are **STRONGLY ENCOURAGED** to be built within 5k blocks of spawn/shopping district. This is done to group the community together, and encourage player interaction!
 
-In regards to where you can build, it's entirely first in best dressed. With that being said, be nice to your neighbours!
+Any farms that are built within 7k blocks are to be prettied up (so they aren't super ugly)
 
-Farms are to be built at 7k+ blocks from spawn/shopping district. Small farms are accepted, if you're unsure please ask! This is compulsory for all users.
+In regards to where you can build, it's entirely first in best dressed. With that being said, be nice to your neighbours!
 
 ## Corporations
 
