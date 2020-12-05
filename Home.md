@@ -58,6 +58,7 @@ Each trader will offer different heads
 - Fire tick is off
 - Enderman grief is off
 - Each player has their own mob spawns (vanilla settings, so 70 monsters per player)
+- Villagers in a 1x1 will have no AI
 
 ## FAQ
 
