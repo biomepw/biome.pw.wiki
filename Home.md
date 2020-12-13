@@ -35,7 +35,6 @@ Setting up a shop will an initial payment of 1 diamond block per 10 x 10 plot,
 In addition to the setup fee, a maintenance fee of 1 diamond _PER WEEK_ fee to be paid every Sunday into a designated location (to be disclosed)
 
 Shop owners have a few expectations:
-- Create the shop in the correct "zone" (relative to the shop's contents)
 - Upon creation of the shop, you have 3 days to link it to the designated path
 - Keep the shop stocked (within reason)
 
@@ -58,7 +57,7 @@ Each trader will offer different heads
 - Fire tick is off
 - Enderman grief is off
 - Each player has their own mob spawns (vanilla settings, so 70 monsters per player)
-- Villagers in a 1x1 will have no AI
+- Trading villagers are to have their AI disabled (/disablevillager)
 
 ## FAQ
 
